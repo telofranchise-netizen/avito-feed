@@ -2,6 +2,7 @@
 <Ads target="Avito.ru" formatVersion="3">
   <Ad>
     <Id>massazh-spiny-cvetnoy-20260729-v2</Id>
+    <DateBegin>2026-11-26</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Красота</ServiceType>
     <ServiceSubtype>СПА-услуги, массаж</ServiceSubtype>
@@ -48,6 +49,8 @@
       <Image url="https://telofranchise-netizen.github.io/avito-feed/photos/massage-back-v1/09-interior-hours.jpg" />
       <Image url="https://telofranchise-netizen.github.io/avito-feed/photos/massage-back-v1/10-interior-detail.jpg" />
     </Images>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
   </Ad>
   <Ad>
     <Id>shvz-cvetnoy-a-20260817-v1</Id>
@@ -196,6 +199,7 @@
   </Ad>
   <Ad>
     <Id>massazh-spiny-ramenki-d-20260820-v1</Id>
+    <DateBegin>2026-11-26</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Красота</ServiceType>
     <ServiceSubtype>СПА-услуги, массаж</ServiceSubtype>
@@ -236,9 +240,12 @@
       <Image url="https://telofranchise-netizen.github.io/avito-feed/photos/massage-back-ramenki-d-v3/09-01-massage-back-ramenki-style-d-v3.jpg" />
       <Image url="https://telofranchise-netizen.github.io/avito-feed/photos/massage-back-ramenki-d-v3/10-01-massage-back-ramenki-style-d-v3.jpg" />
     </Images>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
   </Ad>
   <Ad>
     <Id>massazh-spiny-studencheskaya-e-20260820-v1</Id>
+    <DateBegin>2026-11-26</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Красота</ServiceType>
     <ServiceSubtype>СПА-услуги, массаж</ServiceSubtype>
@@ -279,6 +286,8 @@
       <Image url="https://telofranchise-netizen.github.io/avito-feed/photos/massage-back-studencheskaya-e-v3/09-02-massage-back-studencheskaya-style-e-v3.jpg" />
       <Image url="https://telofranchise-netizen.github.io/avito-feed/photos/massage-back-studencheskaya-e-v3/10-02-massage-back-studencheskaya-style-e-v3.jpg" />
     </Images>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
   </Ad>
   <Ad>
     <Id>massazh-spiny-kutuzovskaya-f-20260820-v1</Id>
@@ -649,6 +658,7 @@
   </Ad>
   <Ad>
     <Id>general-ramenki-20261015-v1</Id>
+    <DateBegin>2026-11-26</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Красота</ServiceType>
     <ServiceSubtype>СПА-услуги, массаж</ServiceSubtype>
@@ -757,6 +767,7 @@
   </Ad>
   <Ad>
     <Id>general-kutuzovskiy-20261015-v1</Id>
+    <DateBegin>2026-11-26</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Красота</ServiceType>
     <ServiceSubtype>СПА-услуги, массаж</ServiceSubtype>
@@ -813,6 +824,7 @@
   </Ad>
   <Ad>
     <Id>anticellulite-cvetnoy-20261015-v1</Id>
+    <DateBegin>2026-11-26</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Красота</ServiceType>
     <ServiceSubtype>СПА-услуги, массаж</ServiceSubtype>
@@ -863,6 +875,7 @@
   </Ad>
   <Ad>
     <Id>anticellulite-ramenki-20261015-v1</Id>
+    <DateBegin>2026-11-26</DateBegin>
     <Category>Предложение услуг</Category>
     <ServiceType>Красота</ServiceType>
     <ServiceSubtype>СПА-услуги, массаж</ServiceSubtype>
